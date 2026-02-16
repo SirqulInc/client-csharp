@@ -1,2 +1,2 @@
-# client-csharp
-CSharp Client SDK for interacting with Sirqul Platform
+# Created with Openapi Generator
+See the project's [REAMDE](src/Org.OpenAPITools/README.md)
